@@ -4,18 +4,23 @@ from math import sqrt
 
 
 def isprime(p):
+   if p<2:
+       return False
+   for i in range(2, int(sqrt(p)+1)):
+       if p%d==0:
+           return False
+    return True
 
-    # votre code ici
 
-    pass
+
+
 
 #### Fonction principale
 
 
 def main():
 
-    # vos appels à la fonction secondaire ici
-
+    print(isprime(3))
     for n in range(100):
         if isprime(n):
             print(n, end=", ")
